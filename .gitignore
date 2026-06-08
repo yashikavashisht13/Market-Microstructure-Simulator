@@ -1,0 +1,12 @@
+# Python junk
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+
+# Node junk
+node_modules/
+.next/
+dist/
+build/
+.DS_Store
